@@ -1,1 +1,61 @@
 /* Start coding here */
+/* รีเซ็ตค่าพื้นฐาน */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    /* จัดกึ่งกลางหน้าจอเพื่อให้ดูสวยเหมือนแบบ */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0; /* สีพื้นหลังของ browser (สมมติขึ้นมาเพื่อให้เห็นขอบดำชัดๆ) */
+    font-family: serif; /* ฟอนต์ตามแบบ */
+}
+
+/* --- ชั้นที่ 1: สีดำ --- */
+.box-black {
+    background-color: black;
+    /* โจทย์: lightgrey และ black มีขนาด 16px */
+    padding: 16px; 
+    
+    /* กำหนดความกว้างรวมเพื่อให้กล่องดูเป็นทรงสี่เหลี่ยมผืนผ้าตามภาพ */
+    width: 800px; 
+}
+
+/* --- ชั้นที่ 2: สีเทาอ่อน --- */
+.box-lightgrey {
+    background-color: lightgrey;
+    /* โจทย์: lightgrey และ black มีขนาด 16px */
+    padding: 16px; 
+}
+
+/* --- ชั้นที่ 3: สีแดง --- */
+.box-crimson {
+    background-color: crimson;
+    /* โจทย์: crimson มีขนาด 24px */
+    padding: 24px; 
+}
+
+/* --- ชั้นในสุด: สีเหลืองกากี --- */
+.box-khaki {
+    background-color: khaki;
+    
+    /* โจทย์: TechUp มีระยะห่างจากขอบ 30px */
+    padding-top: 30px; 
+    
+    /* กำหนดความสูงเพื่อให้พื้นที่สีเหลืองเยอะๆ ตามภาพ */
+    height: 400px; 
+    text-align: center; /* จัดตัวหนังสือให้อยู่ตรงกลางแนวนอน */
+}
+
+/* --- ตัวหนังสือ TechUp --- */
+.text {
+    /* โจทย์: TechUp มีขนาด 72px */
+    font-size: 72px;
+    font-weight: normal; /* ปกติ h1 จะตัวหนา แต่ในรูปดูบางเลยปรับให้ normal */
+    color: black; /* สีตัวอักษร */
+}
