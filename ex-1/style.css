@@ -1,1 +1,28 @@
 /* Start coding here */
+body {
+  font-family: "Sarabun", sans-serif;
+  margin: 0;
+  box-sizing: border-box;
+}
+header {
+  color: rgb(38, 70, 91);
+  background-color: rgb(174, 203, 222);
+  margin: 0;
+  padding: 20px;
+}
+.container {
+  color: rgb(38, 70, 91);
+  border: 2px solid rgb(73, 104, 125);
+  margin: 50px;
+  padding: 0px 20px 10px 20px;
+  width: 600px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+p {
+  font-family: "Ballet", cursive;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+}
