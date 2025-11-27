@@ -1,1 +1,99 @@
-/* Start coding here */
+/* --- Color Palette --- */
+/* กำหนดตัวแปรสีไว้ด้านบน เพื่อให้แก้ง่ายในอนาคต
+   ถ้าสีไม่เข้ากับรูปของคุณ ให้ลองเปลี่ยนค่าสีตรงนี้ครับ
+*/
+:root {
+    --primary-color: #0E7490;   /* สีน้ำเงินเข้ม (สำหรับ Header) */
+    --accent-color: #CA6702;    /* สีส้มอิฐ (สำหรับหัวข้อ/จุดเด่น) */
+    --bg-color: #FDFCDC;        /* สีครีมไข่ไก่ (พื้นหลังเว็บ) */
+    --card-bg: #FFFFFF;         /* สีขาว (พื้นหลังการ์ด) */
+    --text-color: #334155;      /* สีเทาเข้ม (ตัวหนังสือ) */
+}
+
+/* รีเซ็ตค่าเริ่มต้น */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    /* ใช้ฟอนต์ที่ดูทันสมัยขึ้น (ถ้าโหลด Google fonts มาแล้ว) */
+    font-family: 'Sarabun', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+/* --- ส่วน Header --- */
+.main-header {
+    background-color: var(--primary-color);
+    padding: 25px 40px;
+    text-align: center; /* จัดหัวข้อให้อยู่ตรงกลาง */
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); /* เพิ่มเงาบางๆ ใต้ Header */
+    margin-bottom: 50px;
+}
+
+.main-header h1 {
+    color: #ffffff;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 1px; /* เพิ่มระยะห่างตัวอักษรนิดหน่อย */
+}
+
+/* --- ส่วน Container จัดหน้า --- */
+.container {
+    padding: 0 20px;
+    max-width: 800px;
+    margin: 0 auto; /* จัดให้อยู่กึ่งกลางหน้าจออัตโนมัติ */
+}
+
+/* --- ส่วน Card (ตกแต่งใหม่) --- */
+.blog-card {
+    background-color: var(--card-bg);
+    /* ลบ border แบบเดิมออก แล้วใช้ shadow แทน */
+    border-radius: 16px; /* มุมโค้งมน */
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); /* เงาฟุ้งๆ ให้ดูลอย */
+    padding: 25px;
+    margin-bottom: 40px;
+    overflow: hidden; /* ป้องกันไม่ให้รูปภาพล้นออกนอกมุมโค้ง */
+    transition: transform 0.2s; /* เตรียมไว้สำหรับทำ Effect ตอนเอาเมาส์ชี้ */
+}
+
+/* ลูกเล่นเพิ่มเติม: เมื่อเอาเมาส์ชี้ การ์ดจะลอยขึ้นนิดนึง */
+.blog-card:hover {
+    transform: translateY(-5px);
+}
+
+/* --- จัดการรูปภาพ (สำคัญมาก) --- */
+.blog-image {
+    width: 100%; /* ขยายเต็มความกว้างการ์ด */
+    height: 250px; /* กำหนดความสูงตายตัว เพื่อให้ทุกการ์ดสูงเท่ากัน */
+    object-fit: cover; /* พระเอกของเรา! ช่วยครอปรูปให้เต็มพื้นที่โดยสัดส่วนไม่เพี้ยน */
+    border-radius: 12px; /* รูปมุมโค้งนิดหน่อย */
+    margin-bottom: 20px;
+}
+
+/* --- ส่วนเนื้อหาในการ์ด --- */
+.blog-card h2 {
+    color: var(--accent-color); /* ใช้สีส้มอิฐเป็นจุดเด่น */
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.blog-card p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    font-style: normal; /* เอาตัวเอียงแบบ Wireframe ออก */
+}
+
+/* (แถม) ลิงก์อ่านเพิ่มเติม */
+.read-more {
+    text-decoration: none;
+    color: var(--primary-color);
+    font-weight: bold;
+    font-size: 14px;
+}
+.read-more:hover {
+    text-decoration: underline;
+}
