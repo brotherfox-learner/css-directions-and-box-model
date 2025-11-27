@@ -1,19 +1,19 @@
 /* Start coding here */
-body{
-    margin: 0;
+body {
+  margin: 0;
 }
-.container{
-    font-size: 72px;
-    height: 70vh;
-    padding: 30px;
-    background-color: khaki;
-    border: 10px crimson solid;
-    display: flex;
-    justify-content: center;
+.container {
+  font-size: 72px;
+  height: 70vh;
+  padding: 30px;
+  background-color: khaki;
+  border: 10px crimson solid;
+  display: flex;
+  justify-content: center;
 }
-article{
-    border: 16px black solid;
+article {
+  border: 16px black solid;
 }
-main{
-    border: 16px lightgrey solid; ;
+main {
+  border: 16px lightgrey solid;
 }
