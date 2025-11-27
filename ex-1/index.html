@@ -11,7 +11,49 @@
   <link rel="stylesheet" href="./style.css" />
   <title>CSS Direction and Box Model - Ex 1</title>
 </head>
+ <style>
+        body {
+            font-family: sans-serif;
+            padding: 20px;
+        }
 
+        .card {
+            width: 350px;
+            border: 2px solid #ccc;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+        }
+
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .close-box {
+            width: 25px;
+            height: 25px;
+            border: 2px solid black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .card-title {
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .card-footer {
+            margin-top: 10px;
+            color: grey;
+        }
+    </style>
+</head>
+<body>
 <body>
  <div class="card">
         <div class="card-header">
@@ -25,7 +67,7 @@
      div class="card">
         <div class="card-header">
             <div class="card-title">สถานที่น่าเที่ยว 10 อันดับ 2,140</div>
-            <div class="close-box">×</div>
+            <div class="close-box"></div>
         </div>
 
         <div class="card-footer"> Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus quasi accusantium ab nulla adipisci, vitae vel omnis laudantium, suscipit magnam obcaecati earum, iste possimus reprehenderit alias explicabo dolorem totam voluptatum.
